@@ -623,7 +623,7 @@ input[type=range]{flex:1;accent-color:var(--accent)}
         <div class="ls-item" id="lsWeather">🌤️ 서울 날씨 불러오는 중</div>
       </div>
       <h1>채용공고의<br><em>정보 품질</em>을<br>수치로 말하다</h1>
-      <p class="hero-sub">서울시 채용공고 2만 건을 실시간으로 분석합니다.<br>어떤 공고가 지원자를 놓치고 있는지, 데이터가 정확히 짚어드립니다.</p>
+      <p class="hero-sub">서울시 채용공고 <span id="heroSubTotal">4만여</span> 건을 실시간으로 분석합니다.<br>어떤 공고가 지원자를 놓치고 있는지, 데이터가 정확히 짚어드립니다.</p>
       <div class="hbtns">
         <button class="btn-p" onclick="goApp('home',null)">대시보드 보기</button>
         <button class="btn-ghost" onclick="scrollToStory()">데이터 인사이트 ↓</button>
@@ -642,7 +642,7 @@ input[type=range]{flex:1;accent-color:var(--accent)}
     </div>
     <div class="hero-right">
       <div class="hcard">
-        <div class="hcard-title">실시간 점수 분석 샘플<div class="live-badge">LIVE API</div></div>
+        <div class="hcard-title">점수 분석 예시<div class="live-badge">SAMPLE</div></div>
         <div class="hbar-row2"><div class="hbl2">직무상세성</div><div class="hbt2"><div class="hbf2" style="width:0%;background:var(--accent)" data-w="68"></div></div><div class="hbv2">20pt</div></div>
         <div class="hbar-row2"><div class="hbl2">기업소개</div><div class="hbt2"><div class="hbf2" style="width:0%;background:var(--purple)" data-w="52"></div></div><div class="hbv2">10pt</div></div>
         <div class="hbar-row2"><div class="hbl2">급여품질</div><div class="hbt2"><div class="hbf2" style="width:0%;background:var(--green)" data-w="88"></div></div><div class="hbv2">18pt</div></div>
@@ -652,7 +652,7 @@ input[type=range]{flex:1;accent-color:var(--accent)}
         <div class="hdiv"></div>
         <div class="hcard-bottom">
           <div><div style="font-size:1.7rem;font-weight:800;color:var(--green);letter-spacing:-.04em">B</div><div style="font-size:.62rem;color:var(--muted)">등급</div></div>
-          <div style="text-align:right"><div style="font-size:1.7rem;font-weight:800;color:var(--text);letter-spacing:-.04em">76점</div><div style="font-size:.62rem;color:var(--muted)">시장 상위 ~15%</div></div>
+          <div style="text-align:right"><div style="font-size:1.7rem;font-weight:800;color:var(--text);letter-spacing:-.04em">76점</div><div style="font-size:.62rem;color:var(--muted)">시장 상위 약 9%</div></div>
         </div>
       </div>
     </div>
@@ -676,28 +676,28 @@ input[type=range]{flex:1;accent-color:var(--accent)}
       <div class="story-body" id="sbody">스크롤하며 서울시 공공 채용데이터가 발견한 핵심 사실들을 확인하세요.</div>
     </div>
     <div class="story-right">
-      <div class="s-item" id="storyItem1" data-glow="#ff4433" data-h="공고 10건 중<br>7건이 <em>C·D등급</em>" data-b="정보가 충분한 A·B등급 공고는 전체의 22.4%에 불과합니다.">
+      <div class="s-item" id="storyItem1" data-glow="#ff4433" data-h="공고 10건 중<br>7건이 <em>C·D등급</em>" data-b="정보가 충분한 A·B등급 공고는 전체의 30.1%에 불과합니다.">
         <div class="s-num">01</div><div class="s-tag">충격 데이터</div>
         <h3>대부분의 공고는 정보가 불충분하다</h3>
-        <p id="storyGradeP">C등급이 41.5%, D등급이 35.4%로, 채용공고 10건 중 7건 이상이 정보 부족 상태예요. 정보가 충실한 A·S등급 공고는 2.3%에 그칩니다.</p>
+        <p id="storyGradeP">C등급이 69.9%, D등급이 0.0%로, 채용공고 10건 중 7건이 정보 보완이 필요한 상태예요. 정보가 충실한 A·S등급 공고는 1.6%에 그칩니다.</p>
         <div class="s-insight"><div class="s-insight-label">등급별 공고 비율</div>
-          <div class="mbr"><div class="mbl">S · A 등급</div><div class="mbt"><div class="mbf" id="gSA" style="width:2.3%;background:var(--green)"></div></div><div class="mbv" id="gSAv">2.3%</div></div>
-          <div class="mbr"><div class="mbl">B 등급</div><div class="mbt"><div class="mbf" id="gB" style="width:20.8%;background:var(--accent)"></div></div><div class="mbv" id="gBv">20.8%</div></div>
-          <div class="mbr"><div class="mbl">C 등급</div><div class="mbt"><div class="mbf" id="gC" style="width:41.5%;background:var(--yellow)"></div></div><div class="mbv" id="gCv">41.5%</div></div>
-          <div class="mbr"><div class="mbl">D 등급</div><div class="mbt"><div class="mbf" id="gD" style="width:35.4%;background:var(--red)"></div></div><div class="mbv" id="gDv">35.4%</div></div>
+          <div class="mbr"><div class="mbl">S · A 등급</div><div class="mbt"><div class="mbf" id="gSA" style="width:1.6%;background:var(--green)"></div></div><div class="mbv" id="gSAv">1.6%</div></div>
+          <div class="mbr"><div class="mbl">B 등급</div><div class="mbt"><div class="mbf" id="gB" style="width:28.5%;background:var(--accent)"></div></div><div class="mbv" id="gBv">28.5%</div></div>
+          <div class="mbr"><div class="mbl">C 등급</div><div class="mbt"><div class="mbf" id="gC" style="width:69.9%;background:var(--yellow)"></div></div><div class="mbv" id="gCv">69.9%</div></div>
+          <div class="mbr"><div class="mbl">D 등급</div><div class="mbt"><div class="mbf" id="gD" style="width:0.0%;background:var(--red)"></div></div><div class="mbv" id="gDv">0.0%</div></div>
         </div>
       </div>
-      <div class="s-item" data-glow="#3b6eff" data-h="출퇴근편의가<br><em>가장 낮은</em><br>항목" data-b="지원 방법·담당자 정보가 가장 자주 누락됩니다.">
+      <div class="s-item" id="storyItem2" data-glow="#3b6eff" data-h="직무상세성이<br><em>가장 낮은</em><br>항목" data-b="만점 대비 달성률 기준, 담당 업무 설명이 가장 부족합니다.">
         <div class="s-num">02</div><div class="s-tag">항목 분석</div>
-        <h3>출퇴근편의 점수가 시장에서 가장 낮다</h3>
-        <p>6개 항목 가운데 출퇴근편의 점수가 가장 낮아요. 지원 방법, 담당자 연락처, 인근 지하철역 정보만 추가해도 등급이 한 단계 올라갈 수 있습니다.</p>
-        <div class="s-insight"><div class="s-insight-label">실시간 항목별 평균 점수</div><div id="storyScoreBar">로딩 중...</div></div>
+        <h3 id="storyItem2H">직무상세성 점수가 시장에서 가장 낮다</h3>
+        <p id="storyItem2P">항목마다 만점이 다르기 때문에 만점 대비 달성률로 비교하면, 직무상세성이 평균 8.89점/30점(29.6%)으로 가장 낮아요. 담당 업무와 필요 역량을 구체적으로 적는 것만으로도 등급이 올라갈 수 있습니다.</p>
+        <div class="s-insight"><div class="s-insight-label">실시간 항목별 평균 점수 (만점 대비)</div><div id="storyScoreBar">로딩 중...</div></div>
       </div>
-      <div class="s-item" id="storyItem3" data-glow="#a78bfa" data-h="경력 무관<br>공고가 <em>60%+</em><br>차지" data-b="신입·경력 구분 없는 공고가 시장 대다수입니다.">
+      <div class="s-item" id="storyItem3" data-glow="#a78bfa" data-h="경력 무관<br>공고가 <em>68%+</em><br>차지" data-b="신입·경력 구분 없는 공고가 시장 대다수입니다.">
         <div class="s-num">03</div><div class="s-tag">시장 구조</div>
         <h3>경력 무관 공고가 시장 과반수</h3>
         <p>경력 무관 공고가 전체의 절반을 넘습니다. 특히 돌봄·서비스 직군에 몰려 있는데, 이 영역일수록 공고별 정보 품질 차이가 큰 편입니다.</p>
-        <div class="stat-pill"><div class="sp-num" id="storyCareerPct">—%</div><div class="sp-text">경력 무관 공고 비율<br><span id="storyCareerCount">— 건</span></div></div>
+        <div class="stat-pill"><div class="sp-num" id="storyCareerPct">67.6%</div><div class="sp-text">경력 무관 공고 비율<br><span id="storyCareerCount">— 건</span></div></div>
         <div class="qblock" style="margin-top:18px"><p>"직무 특성과 무관하게 경력 조건 미기재가 관행화된 영역에서 정보 품질 격차가 가장 크게 나타납니다."</p><cite>— JobLens 실시간 분석 결과</cite></div>
       </div>
       <div class="s-item" data-glow="#00d68f" data-h="내 공고는<br>시장에서<br><em>몇 위?</em>" data-b="Diagnosis 탭에서 즉시 확인하세요.">
@@ -734,7 +734,7 @@ input[type=range]{flex:1;accent-color:var(--accent)}
     <div class="metrics-row reveal-group" id="homeMetrics">
       <div class="mc reveal"><div class="ml">전체 활성 공고</div><div class="mv skeleton sk-text"></div></div>
       <div class="mc reveal"><div class="ml">평균 점수</div><div class="mv skeleton sk-text"></div></div>
-      <div class="mc reveal"><div class="ml">A등급 비율</div><div class="mv skeleton sk-text"></div></div>
+      <div class="mc reveal"><div class="ml">A등급 이상 비율</div><div class="mv skeleton sk-text"></div></div>
       <div class="mc reveal"><div class="ml">직무 종류</div><div class="mv skeleton sk-text"></div></div>
       <div class="mc reveal"><div class="ml">최근 7일 신규</div><div class="mv skeleton sk-text"></div></div>
     </div>
@@ -1032,13 +1032,13 @@ input[type=range]{flex:1;accent-color:var(--accent)}
         <span style="font-size:.7rem;font-weight:700;color:var(--green);letter-spacing:.08em;text-transform:uppercase">HR Analytics Platform</span>
       </div>
       <h1 style="font-size:clamp(2rem,4vw,3.8rem);font-weight:800;color:var(--text);letter-spacing:-.05em;line-height:1.1;margin-bottom:18px">채용공고의 <span style="color:var(--accent)">정보 품질</span>을<br>데이터로 측정합니다</h1>
-      <p style="font-size:.96rem;color:var(--muted2);line-height:1.75;max-width:560px;margin:0 auto 36px">서울시 공공 채용공고 20,000건을 실시간으로 수집하고<br>6가지 지표로 정보 품질을 자동 분석하는 HR Analytics 서비스</p>
+      <p style="font-size:.96rem;color:var(--muted2);line-height:1.75;max-width:560px;margin:0 auto 36px">서울시 공공 채용공고 <span id="aboutSubTotal">4만여</span>건을 자동으로 수집하고<br>6가지 지표로 정보 품질을 자동 분석하는 HR Analytics 서비스</p>
       <div style="display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap">
-        <div style="text-align:center"><div style="font-size:2.2rem;font-weight:800;color:var(--text);letter-spacing:-.04em;line-height:1">20,000<span style="color:var(--accent)">+</span></div><div style="font-size:.72rem;color:var(--muted);margin-top:4px">실시간 채용공고</div></div>
+        <div style="text-align:center"><div style="font-size:2.2rem;font-weight:800;color:var(--text);letter-spacing:-.04em;line-height:1" id="aboutTotal1">42,000<span style="color:var(--accent)">+</span></div><div style="font-size:.72rem;color:var(--muted);margin-top:4px">분석 채용공고</div></div>
         <div style="width:1px;height:40px;background:var(--line2)"></div>
         <div style="text-align:center"><div style="font-size:2.2rem;font-weight:800;color:var(--text);letter-spacing:-.04em;line-height:1">6<span style="color:var(--accent)">개</span></div><div style="font-size:.72rem;color:var(--muted);margin-top:4px">진단 지표</div></div>
         <div style="width:1px;height:40px;background:var(--line2)"></div>
-        <div style="text-align:center"><div style="font-size:2.2rem;font-weight:800;color:var(--text);letter-spacing:-.04em;line-height:1">1<span style="color:var(--accent)">시간</span></div><div style="font-size:.72rem;color:var(--muted);margin-top:4px">자동 갱신 주기</div></div>
+        <div style="text-align:center"><div style="font-size:2.2rem;font-weight:800;color:var(--text);letter-spacing:-.04em;line-height:1">1<span style="color:var(--accent)">시간</span></div><div style="font-size:.72rem;color:var(--muted);margin-top:4px">데이터 캐시 갱신 주기</div></div>
         <div style="width:1px;height:40px;background:var(--line2)"></div>
         <div style="text-align:center"><div style="font-size:2.2rem;font-weight:800;color:var(--text);letter-spacing:-.04em;line-height:1">5<span style="color:var(--accent)">등급</span></div><div style="font-size:.72rem;color:var(--muted);margin-top:4px">S·A·B·C·D</div></div>
       </div>
@@ -1051,19 +1051,19 @@ input[type=range]{flex:1;accent-color:var(--accent)}
       <p style="font-size:.86rem;color:var(--muted2);margin-bottom:28px;line-height:1.7">정보가 부족한 채용공고는 지원자의 이탈을 유발하고 기업 이미지에 부정적 영향을 미칩니다.</p>
       <div class="reveal-group" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line2);border-radius:16px;overflow:hidden">
         <div class="reveal" style="background:var(--bg2);padding:28px 24px">
-          <div style="font-size:2rem;font-weight:800;color:var(--red);letter-spacing:-.04em;margin-bottom:8px" id="aboutCdPct">77%</div>
+          <div style="font-size:2rem;font-weight:800;color:var(--red);letter-spacing:-.04em;margin-bottom:8px" id="aboutCdPct">69.9%</div>
           <div style="font-size:.84rem;font-weight:700;color:var(--text);margin-bottom:6px">C·D등급 공고 비율</div>
-          <div style="font-size:.76rem;color:var(--muted2);line-height:1.6" id="aboutCdDesc">분석된 공고의 77%가 핵심 정보 부족으로 구직자의 지원 판단을 어렵게 만듭니다.</div>
+          <div style="font-size:.76rem;color:var(--muted2);line-height:1.6" id="aboutCdDesc">분석된 공고의 69.9%가 핵심 정보 부족으로 구직자의 지원 판단을 어렵게 만듭니다.</div>
         </div>
         <div class="reveal" style="background:var(--bg2);padding:28px 24px">
-          <div style="font-size:2rem;font-weight:800;color:var(--yellow);letter-spacing:-.04em;margin-bottom:8px" id="aboutSaPct">2.3%</div>
+          <div style="font-size:2rem;font-weight:800;color:var(--yellow);letter-spacing:-.04em;margin-bottom:8px" id="aboutSaPct">1.6%</div>
           <div style="font-size:.84rem;font-weight:700;color:var(--text);margin-bottom:6px">S·A등급 공고 비율</div>
-          <div style="font-size:.76rem;color:var(--muted2);line-height:1.6" id="aboutSaDesc">정보가 충분한 최상위 공고는 전체의 2.3%에 불과합니다. 차별화 기회가 열려있습니다.</div>
+          <div style="font-size:.76rem;color:var(--muted2);line-height:1.6" id="aboutSaDesc">정보가 충분한 최상위 공고는 전체의 1.6%에 불과합니다. 차별화 기회가 열려있습니다.</div>
         </div>
         <div class="reveal" style="background:var(--bg2);padding:28px 24px">
-          <div style="font-size:2rem;font-weight:800;color:var(--green);letter-spacing:-.04em;margin-bottom:8px" id="aboutLowScore">5.68</div>
-          <div style="font-size:.84rem;font-weight:700;color:var(--text);margin-bottom:6px" id="aboutLowLabel">출퇴근편의 평균 점수</div>
-          <div style="font-size:.76rem;color:var(--muted2);line-height:1.6" id="aboutLowDesc">6개 항목 중 가장 낮은 점수. 지하철역 정보 한 줄만 추가해도 등급이 올라갑니다.</div>
+          <div style="font-size:2rem;font-weight:800;color:var(--green);letter-spacing:-.04em;margin-bottom:8px" id="aboutLowScore">8.89</div>
+          <div style="font-size:.84rem;font-weight:700;color:var(--text);margin-bottom:6px" id="aboutLowLabel">직무상세성 평균 점수 (만점 30점, 29.6%)</div>
+          <div style="font-size:.76rem;color:var(--muted2);line-height:1.6" id="aboutLowDesc">6개 항목 중 만점 대비 가장 낮은 점수. 담당 업무를 구체적으로 적으면 등급이 올라갑니다.</div>
         </div>
       </div>
     </div>
@@ -1072,7 +1072,7 @@ input[type=range]{flex:1;accent-color:var(--accent)}
     <div style="margin-bottom:48px">
       <div class="sec-tag">Scoring System</div>
       <h2 style="font-size:1.6rem;font-weight:800;color:var(--text);letter-spacing:-.03em;margin-bottom:8px">JobLens Score 측정 방법</h2>
-      <p style="font-size:.86rem;color:var(--muted2);margin-bottom:28px;line-height:1.7">6개 항목의 키워드 분석과 정보 충실도를 기반으로 0~100점을 자동 산출합니다.</p>
+      <p style="font-size:.86rem;color:var(--muted2);margin-bottom:28px;line-height:1.7">6개 항목의 키워드 분석과 정보 충실도를 기반으로 0~115점(6개 항목 원점수 합계)을 자동 산출합니다.</p>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px">
         <div style="background:var(--bg2);border:1px solid var(--line2);border-radius:12px;padding:20px">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
@@ -1421,10 +1421,14 @@ function updateHeroStats(data){
   function doUpdate(){
     const totalEl=document.getElementById('heroTotal');
     const avgEl=document.getElementById('heroAvg');
-    if(totalEl) totalEl.innerHTML=total.toLocaleString()+'<span>건</span>';
+    if(totalEl) totalEl.innerHTML=total.toLocaleString('ko-KR')+'<span>건</span>';
     if(avgEl) avgEl.innerHTML=avg+'<span>점</span>';
+    const subEl=document.getElementById('heroSubTotal');
+    if(subEl) subEl.textContent=total.toLocaleString('ko-KR');
+    const aboutSubEl=document.getElementById('aboutSubTotal');
+    if(aboutSubEl) aboutSubEl.textContent=total.toLocaleString('ko-KR');
     document.querySelectorAll('[id^="aboutTotal"]').forEach(el=>{
-      el.innerHTML=total.toLocaleString()+'<span style="color:var(--accent)">+</span>';
+      el.innerHTML=total.toLocaleString('ko-KR')+'<span style="color:var(--accent)">+</span>';
     });
   }
   doUpdate();
@@ -1451,7 +1455,7 @@ function updateStoryStats(data){
     const cdOutOf10=Math.round((cPct+dPct)/10);
     const abPct=(( (gd['A']||0)+b )/totalG*100).toFixed(1);
     const pEl=document.getElementById('storyGradeP');
-    if(pEl)pEl.textContent=`C등급이 ${cPct.toFixed(1)}%, D등급이 ${dPct.toFixed(1)}%로, 채용공고 10건 중 ${cdOutOf10}건 이상이 정보 부족 상태예요. 정보가 충실한 A·S등급 공고는 ${saPct.toFixed(1)}%에 그칩니다.`;
+    if(pEl)pEl.textContent=`C등급이 ${cPct.toFixed(1)}%, D등급이 ${dPct.toFixed(1)}%로, 채용공고 10건 중 ${cdOutOf10}건이 정보 보완이 필요한 상태예요. 정보가 충실한 A·S등급 공고는 ${saPct.toFixed(1)}%에 그칩니다.`;
     const itemEl=document.getElementById('storyItem1');
     if(itemEl){
       const newH=`공고 10건 중<br>${cdOutOf10}건이 <em>C·D등급</em>`;
@@ -1476,29 +1480,47 @@ function updateStoryStats(data){
 
   const avgs=data.score_cols_avg||{};
   const labels=Object.keys(avgs),vals=Object.values(avgs),maxV=Math.max(...vals,1);
+  const SMAXMAP={'직무상세성':30,'기업소개':20,'급여품질':20,'복지':15,'근무조건':20,'출퇴근편의':10};
+  const maxOf=l=>SMAXMAP[l]||20;
   document.getElementById('storyScoreBar').innerHTML=labels.map((l,i)=>{
-    const v=vals[i],pct=(v/20*100).toFixed(1);
+    const v=vals[i],pct=Math.min(v/maxOf(l)*100,100).toFixed(1);
     const col=i===5?'var(--red)':i<=1?'var(--yellow)':'var(--accent)';
-    return `<div class="mbr"><div class="mbl">${l}</div><div class="mbt"><div class="mbf" style="width:${pct}%;background:${col}"></div></div><div class="mbv">${v}</div></div>`;
+    return `<div class="mbr"><div class="mbl">${l}</div><div class="mbt"><div class="mbf" style="width:${pct}%;background:${col}"></div></div><div class="mbv">${v}/${maxOf(l)}</div></div>`;
   }).join('');
   if(labels.length){
-    const minIdx=vals.indexOf(Math.min(...vals));
-    const lowLabel=labels[minIdx],lowVal=vals[minIdx];
+    const ratios=labels.map((l,i)=>vals[i]/maxOf(l));
+    const minIdx=ratios.indexOf(Math.min(...ratios));
+    const lowLabel=labels[minIdx],lowVal=vals[minIdx],lowPct=(ratios[minIdx]*100).toFixed(1),lowMax=maxOf(lowLabel);
+    const josa=w=>{const c=w.charCodeAt(w.length-1)-0xAC00;return (c>=0&&c<=11171&&c%28!==0)?'이':'가';};
+    const it2=document.getElementById('storyItem2');
+    if(it2){
+      const h2=`${lowLabel}${josa(lowLabel)}<br><em>가장 낮은</em><br>항목`;
+      it2.dataset.h=h2;
+      it2.dataset.b=`만점 대비 달성률 기준, ${lowLabel} 정보가 가장 부족합니다.`;
+      const h3El=document.getElementById('storyItem2H'),p2El=document.getElementById('storyItem2P');
+      if(h3El)h3El.textContent=`${lowLabel} 점수가 시장에서 가장 낮다`;
+      if(p2El)p2El.textContent=`항목마다 만점이 다르기 때문에 만점 대비 달성률로 비교하면, ${lowLabel}${josa(lowLabel)} 평균 ${lowVal}점/${lowMax}점(${lowPct}%)으로 가장 낮아요. 해당 항목 정보를 보완하면 등급이 올라갈 수 있습니다.`;
+      if(it2.classList.contains('active')){
+        const hEl=document.getElementById('shl'),bEl=document.getElementById('sbody');
+        if(hEl)hEl.innerHTML=h2;
+        if(bEl)bEl.textContent=it2.dataset.b;
+      }
+    }
     const lsEl=document.getElementById('aboutLowScore'),llEl=document.getElementById('aboutLowLabel'),ldEl=document.getElementById('aboutLowDesc');
     if(lsEl)lsEl.textContent=lowVal;
-    if(llEl)llEl.textContent=`${lowLabel} 평균 점수`;
+    if(llEl)llEl.textContent=`${lowLabel} 평균 점수 (만점 ${lowMax}점, ${lowPct}%)`;
     if(ldEl)ldEl.textContent=`6개 항목 중 가장 낮은 점수. ${lowLabel} 정보를 보완하면 등급이 올라갈 수 있습니다.`;
   }
 
   // 경력 무관 비율
   const career=data.career_dist||{};
   const total=Object.values(career).reduce((a,b)=>a+b,0);
-  const muGwan=career['무관']||0;
+  const muGwan=(career['무관']||0)+(career['관계없음']||0);
   const pct=total?((muGwan/total)*100).toFixed(1):'—';
   const el1=document.getElementById('storyCareerPct');
   const el2=document.getElementById('storyCareerCount');
   if(el1)el1.textContent=pct+'%';
-  if(el2)el2.textContent=muGwan.toLocaleString()+' 건 / '+total.toLocaleString()+'건';
+  if(el2)el2.textContent=muGwan.toLocaleString('ko-KR')+' 건 / '+total.toLocaleString('ko-KR')+'건';
   const item3=document.getElementById('storyItem3');
   if(item3&&pct!=='—'){
     const newH3=`경력 무관<br>공고가 <em>${Math.round(pct)}%+</em><br>차지`;
@@ -1513,7 +1535,7 @@ function updateStoryStats(data){
 function renderHome(data){
   // 서브타이틀
   document.getElementById('homeSubtitle').textContent=
-    `서울시 공공 채용공고 ${data.total.toLocaleString()}건 실시간 분석 · 마지막 업데이트: ${data.last_updated}`;
+    `서울시 공공 채용공고 ${data.total.toLocaleString('ko-KR')}건 실시간 분석 · 마지막 업데이트: ${data.last_updated}`;
 
   // 메트릭
   const gradeDist=data.grade_dist||{};
@@ -1521,11 +1543,11 @@ function renderHome(data){
   const aRatio=data.total?((aCount/data.total)*100).toFixed(1):'—';
   const jobCount=Object.keys(data.job_top10||{}).length;
   document.getElementById('homeMetrics').innerHTML=`
-    <div class="mc"><div class="ml">전체 활성 공고</div><div class="mv">${data.total.toLocaleString()}</div><div class="ms">수집 완료</div></div>
-    <div class="mc"><div class="ml">평균 점수</div><div class="mv">${data.avg_score}</div><div class="ms">/ 100점</div></div>
-    <div class="mc"><div class="ml">A등급 비율</div><div class="mv">${aRatio}%</div><div class="ms">${aCount.toLocaleString()}건</div></div>
+    <div class="mc"><div class="ml">전체 활성 공고</div><div class="mv">${data.total.toLocaleString('ko-KR')}</div><div class="ms">수집 완료</div></div>
+    <div class="mc"><div class="ml">평균 점수</div><div class="mv">${data.avg_score}</div><div class="ms">/ 115점 (원점수)</div></div>
+    <div class="mc"><div class="ml">A등급 이상 비율</div><div class="mv">${aRatio}%</div><div class="ms">${aCount.toLocaleString('ko-KR')}건</div></div>
     <div class="mc"><div class="ml">직무 종류</div><div class="mv">${jobCount}<span style="font-size:.9rem;color:var(--muted)">+</span></div><div class="ms">직무군</div></div>
-    <div class="mc"><div class="ml">최근 7일 신규</div><div class="mv">${data.recent7.toLocaleString()}</div><div class="ms">건 등록</div></div>`;
+    <div class="mc"><div class="ml">최근 7일 신규</div><div class="mv">${data.recent7.toLocaleString('ko-KR')}</div><div class="ms">건 등록</div></div>`;
 
   // 오늘의 하이라이트 — 가장 많이 등록된 직무
   const jobTop10Entries=Object.entries(data.job_top10||{});
@@ -1533,7 +1555,7 @@ function renderHome(data){
     const[topJobName,topJobCount]=jobTop10Entries.sort((a,b)=>b[1]-a[1])[0];
     document.getElementById('hlJobType').classList.remove('skeleton','sk-text');
     document.getElementById('hlJobType').textContent=topJobName;
-    document.getElementById('hlJobCount').textContent=`전체 ${jobTop10Entries.length}개 직무군 중 ${topJobCount.toLocaleString()}건으로 1위`;
+    document.getElementById('hlJobCount').textContent=`주요 ${jobTop10Entries.length}개 직무군 중 ${topJobCount.toLocaleString('ko-KR')}건으로 1위`;
   }
 
   // Trend SVG
@@ -1543,7 +1565,7 @@ function renderHome(data){
   const hist=data.hist||{};
   const hvals=Object.values(hist),hmx=Math.max(...hvals,1);
   document.getElementById('histBars').classList.remove('skeleton');
-  document.getElementById('histBars').innerHTML=hvals.map((v,i)=>`<div class="hb" style="height:${Math.max(3,(v/hmx*90))}px;background:${(i>=4&&i<=7)?'rgba(59,110,255,.65)':'rgba(59,110,255,.25)'}" title="${v.toLocaleString()}건"></div>`).join('');
+  document.getElementById('histBars').innerHTML=hvals.map((v,i)=>`<div class="hb" style="height:${Math.max(3,(v/hmx*90))}px;background:${(i>=4&&i<=7)?'rgba(59,110,255,.65)':'rgba(59,110,255,.25)'}" title="${v.toLocaleString('ko-KR')}건"></div>`).join('');
 
   // 파이차트
   drawPie('gradePieSvg','gradeLegend',gradeDist,GC);
@@ -1764,7 +1786,7 @@ function renderSeasonalDecomp(trend){
 async function renderMarket(data){
   const top10=data.job_top10||{},mc=Math.max(...Object.values(top10),1);
   document.getElementById('jobTopBars').classList.remove('skeleton');
-  document.getElementById('jobTopBars').innerHTML=Object.entries(top10).map(([l,v])=>`<div class="hbar-row"><div class="hbl">${l}</div><div class="hbt"><div class="hbf" data-mkt="1" style="width:0%" data-w="${(v/mc*100).toFixed(1)}"></div></div><div class="hbv">${v.toLocaleString()}</div></div>`).join('');
+  document.getElementById('jobTopBars').innerHTML=Object.entries(top10).map(([l,v])=>`<div class="hbar-row"><div class="hbl">${l}</div><div class="hbt"><div class="hbf" data-mkt="1" style="width:0%" data-w="${(v/mc*100).toFixed(1)}"></div></div><div class="hbv">${v.toLocaleString('ko-KR')}</div></div>`).join('');
   drawPie('careerPieSvg','careerLegend',data.career_dist||{},{무관:'#3b6eff',경력:'#00d68f',신입:'#ffcc00'});
   drawTrendSVG('trendSvg2',null,data.trend||[]);
   renderSeasonalDecomp(data.trend||[]);
@@ -1772,11 +1794,11 @@ async function renderMarket(data){
   const hist=data.hist||{};
   const hvals=Object.values(hist),hmx=Math.max(...hvals,1);
   document.getElementById('histBars2').classList.remove('skeleton');
-  document.getElementById('histBars2').innerHTML=hvals.map((v,i)=>`<div class="hb" style="height:${Math.max(3,(v/hmx*90))}px;background:${(i>=4&&i<=7)?'rgba(59,110,255,.65)':'rgba(59,110,255,.25)'}" title="${v.toLocaleString()}건"></div>`).join('');
+  document.getElementById('histBars2').innerHTML=hvals.map((v,i)=>`<div class="hb" style="height:${Math.max(3,(v/hmx*90))}px;background:${(i>=4&&i<=7)?'rgba(59,110,255,.65)':'rgba(59,110,255,.25)'}" title="${v.toLocaleString('ko-KR')}건"></div>`).join('');
   const gradeDist=data.grade_dist||{};
   const aCount=(gradeDist['A']||0)+(gradeDist['S']||0);
   document.getElementById('mktAvg').textContent=data.avg_score;
-  document.getElementById('mktA').textContent=aCount.toLocaleString();
+  document.getElementById('mktA').textContent=aCount.toLocaleString('ko-KR');
   document.getElementById('mktJobs').textContent=Object.keys(top10).length+'+';
 
   // ── TOP10/산점도/상관관계용 데이터 비동기 로드 후 렌더 ──
@@ -1878,10 +1900,10 @@ function renderScatter(){
     const emptyEl=document.getElementById('scatterEmptyState');
     emptyEl.style.display='block';
     document.getElementById('scatterEmptyDesc').innerHTML=wageTextJobs>=sampleN
-      ? `전체 ${realTotal.toLocaleString()}건의 공고 대부분이 급여를 "협의", "회사 내규에 따름" 등으로만 표기해, 숫자로 환산할 수 있는 금액이 없습니다. 구체적인 금액을 명시하는 공고가 늘어나면 분석이 표시됩니다.`
+      ? `전체 ${realTotal.toLocaleString('ko-KR')}건의 공고 대부분이 급여를 "협의", "회사 내규에 따름" 등으로만 표기해, 숫자로 환산할 수 있는 금액이 없습니다. 구체적인 금액을 명시하는 공고가 늘어나면 분석이 표시됩니다.`
       : wageTextJobs
-      ? `전체 ${realTotal.toLocaleString()}건 중 급여 금액을 구체적인 숫자로 명시한 공고가 없어 급여-점수 상관관계를 계산할 수 없습니다.`
-      : `전체 ${realTotal.toLocaleString()}건 중 급여 정보를 입력한 공고가 없어 급여-점수 상관관계를 계산할 수 없습니다.`;
+      ? `전체 ${realTotal.toLocaleString('ko-KR')}건 중 급여 금액을 구체적인 숫자로 명시한 공고가 없어 급여-점수 상관관계를 계산할 수 없습니다.`
+      : `전체 ${realTotal.toLocaleString('ko-KR')}건 중 급여 정보를 입력한 공고가 없어 급여-점수 상관관계를 계산할 수 없습니다.`;
     document.getElementById('scatterCorr').innerHTML=`구체적인 급여 금액을 명시한 공고가 부족해 상관계수를 계산할 수 없습니다. 금액이 명시된 공고가 늘어나면 자동으로 분석이 표시됩니다.`;
     return;
 
@@ -2183,7 +2205,7 @@ async function filterJobs(page){
     if(sort==='score_desc')searchJobsCache.sort((a,b)=>(b.종합점수||0)-(a.종합점수||0));
     else if(sort==='recent')searchJobsCache.sort((a,b)=>(b.JO_REG_DT||'').localeCompare(a.JO_REG_DT||''));
     else if(sort==='wage_desc')searchJobsCache.sort((a,b)=>wageNum(b.HOPE_WAGE)-wageNum(a.HOPE_WAGE));
-    document.getElementById('sc').innerHTML=`검색 결과: <b>${data.total.toLocaleString()}</b>건`;
+    document.getElementById('sc').innerHTML=`검색 결과: <b>${data.total.toLocaleString('ko-KR')}</b>건`;
     document.getElementById('jtb').innerHTML=searchJobsCache.map((j,i)=>`
       <tr tabindex="0" aria-label="${(j.CMPNY_NM||'')} ${(j.JO_SJ||'')} 상세보기" onclick="openJobModal(searchJobsCache[${i}])" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
         <td class="bold">${sh(j.CMPNY_NM,16)}${pensionBadge(j)}</td><td class="bold">${sh(j.JO_SJ,26)}</td>
@@ -2224,7 +2246,7 @@ async function openJobModal(j){
     ${(j.연금매칭===true||j.연금매칭==='True'||j.연금매칭==='true')&&j.연금평균연봉?`
     <div style="background:rgba(0,214,143,.08);border:1px solid rgba(0,214,143,.25);border-radius:10px;padding:12px 14px;margin:10px 0">
       <div style="font-size:.72rem;font-weight:700;color:var(--green);margin-bottom:3px">💰 국민연금 데이터 기준 이 회사 평균 연봉</div>
-      <div style="font-size:1.1rem;font-weight:800;color:var(--text)">약 ${Math.round(j.연금평균연봉/10000).toLocaleString()}만원 <span style="font-size:.68rem;font-weight:600;color:var(--muted)">(가입자 ${Number(j.연금가입자수).toLocaleString()}명 기준 추정치)</span></div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--text)">약 ${Math.round(j.연금평균연봉/10000).toLocaleString('ko-KR')}만원 <span style="font-size:.68rem;font-weight:600;color:var(--muted)">(가입자 ${Number(j.연금가입자수).toLocaleString('ko-KR')}명 기준 추정치)</span></div>
       <div style="font-size:.66rem;color:var(--muted);margin-top:5px;line-height:1.5">* 국민연금 신고소득 기반 역산 추정값이며, 소득 상한(월 약 637만원) 때문에 고연봉일수록 실제보다 낮게 나올 수 있어요.</div>
     </div>`:''}
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px">
@@ -2398,7 +2420,7 @@ function runDiag(){
     document.getElementById('dm').innerHTML=`
       <div class="dmc"><div class="ml">예상 점수</div><div class="mv">${tot.toFixed(1)}</div></div>
       <div class="dmc" id="dmGradeBox"><div class="ml">예상 등급</div><div class="mv"><span class="gb g-${grade}">${grade}</span></div></div>
-      <div class="dmc"><div class="ml">시장 내 순위</div><div class="mv" style="font-size:1.2rem">${rank.toLocaleString()} <span style="font-size:.75rem;color:var(--muted)">/ ${totC.toLocaleString()}</span></div></div>
+      <div class="dmc"><div class="ml">시장 내 순위</div><div class="mv" style="font-size:1.2rem">${rank.toLocaleString('ko-KR')} <span style="font-size:.75rem;color:var(--muted)">/ ${totC.toLocaleString('ko-KR')}</span></div></div>
       <div class="dmc"><div class="ml">시장 백분위</div><div class="mv">${pct.toFixed(1)}%</div></div>`;
     const gradeBox=document.getElementById('dmGradeBox');
     if(gradeBox){
@@ -2482,7 +2504,7 @@ function runDiag(){
         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border-radius:10px;overflow:hidden;margin-bottom:16px">
           <div style="background:var(--bg3);padding:14px 16px">
             <div style="font-size:.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px">시장 내 순위</div>
-            <div style="font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-.03em">${rank.toLocaleString()}<span style="font-size:.75rem;color:var(--muted);font-weight:400"> / ${totC.toLocaleString()}</span></div>
+            <div style="font-size:1.4rem;font-weight:800;color:var(--text);letter-spacing:-.03em">${rank.toLocaleString('ko-KR')}<span style="font-size:.75rem;color:var(--muted);font-weight:400"> / ${totC.toLocaleString('ko-KR')}</span></div>
           </div>
           <div style="background:var(--bg3);padding:14px 16px">
             <div style="font-size:.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px">경쟁력 수준</div>
@@ -2500,7 +2522,7 @@ function runDiag(){
     let diagCount=parseInt(localStorage.getItem('joblens_diag_count')||'0',10)+1;
     try{localStorage.setItem('joblens_diag_count',diagCount);}catch(e){}
     const usageBadge=document.getElementById('diagUsageBadge');
-    if(usageBadge)usageBadge.textContent=diagCount===1?'🎯 첫 진단이에요!':`🎯 ${diagCount.toLocaleString()}번째 진단`;
+    if(usageBadge)usageBadge.textContent=diagCount===1?'🎯 첫 진단이에요!':`🎯 ${diagCount.toLocaleString('ko-KR')}번째 진단`;
   },1200);
 }
 
